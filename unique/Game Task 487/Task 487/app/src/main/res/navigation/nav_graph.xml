@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/nav_graph"
+            app:startDestination="@id/libGDXFragment">
+
+    <fragment
+            android:id="@+id/libGDXFragment"
+            android:name="com.quantm.path8842.wavecor7715.novaa5539.game.LibGDXFragment"
+            android:label="LibGDXFragment"/>
+
+</navigation>
