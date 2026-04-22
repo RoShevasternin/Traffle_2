@@ -1,0 +1,96 @@
+all.png
+size: 990, 404
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+autospin_def
+  rotate: false
+  xy: 716, 2
+  size: 135, 128
+  orig: 135, 128
+  offset: 0, 0
+  index: -1
+autospin_dis
+  rotate: false
+  xy: 853, 2
+  size: 135, 128
+  orig: 135, 128
+  offset: 0, 0
+  index: -1
+autospin_press
+  rotate: false
+  xy: 2, 132
+  size: 135, 128
+  orig: 135, 128
+  offset: 0, 0
+  index: -1
+cat_minus_def
+  rotate: false
+  xy: 2, 2
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+cat_minus_press
+  rotate: false
+  xy: 98, 2
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+cat_plus_def
+  rotate: false
+  xy: 194, 2
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+cat_plus_press
+  rotate: false
+  xy: 290, 2
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 139, 132
+  size: 234, 228
+  orig: 234, 228
+  offset: 0, 0
+  index: -1
+speed_def
+  rotate: false
+  xy: 386, 2
+  size: 108, 109
+  orig: 108, 109
+  offset: 0, 0
+  index: -1
+speed_dis
+  rotate: false
+  xy: 496, 2
+  size: 108, 109
+  orig: 108, 109
+  offset: 0, 0
+  index: -1
+speed_press
+  rotate: false
+  xy: 606, 2
+  size: 108, 109
+  orig: 108, 109
+  offset: 0, 0
+  index: -1
+spin_def
+  rotate: false
+  xy: 375, 132
+  size: 286, 270
+  orig: 286, 270
+  offset: 0, 0
+  index: -1
+spin_dis
+  rotate: false
+  xy: 663, 132
+  size: 286, 270
+  orig: 286, 270
+  offset: 0, 0
+  index: -1

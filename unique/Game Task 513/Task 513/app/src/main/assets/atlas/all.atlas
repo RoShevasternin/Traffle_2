@@ -1,0 +1,257 @@
+all.png
+size: 1968, 967
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+credit
+  rotate: false
+  xy: 444, 2
+  size: 69, 55
+  orig: 69, 55
+  offset: 0, 0
+  index: -1
+double_shans
+  rotate: false
+  xy: 1685, 133
+  size: 281, 320
+  orig: 281, 320
+  offset: 0, 0
+  index: -1
+gates_of_olimpus
+  rotate: false
+  xy: 1691, 2
+  size: 250, 129
+  orig: 250, 129
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 2, 133
+  size: 237, 182
+  orig: 237, 182
+  offset: 0, 0
+  index: -1
+info_deff
+  rotate: false
+  xy: 515, 2
+  size: 63, 63
+  orig: 63, 63
+  offset: 0, 0
+  index: -1
+info_press
+  rotate: false
+  xy: 580, 2
+  size: 63, 63
+  orig: 63, 63
+  offset: 0, 0
+  index: -1
+menu_def
+  rotate: false
+  xy: 1243, 2
+  size: 95, 95
+  orig: 95, 95
+  offset: 0, 0
+  index: -1
+menu_press
+  rotate: false
+  xy: 1340, 2
+  size: 95, 95
+  orig: 95, 95
+  offset: 0, 0
+  index: -1
+minus_dis
+  rotate: false
+  xy: 859, 2
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+minus_press
+  rotate: false
+  xy: 955, 2
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+off
+  rotate: false
+  xy: 645, 2
+  size: 105, 37
+  orig: 105, 37
+  offset: 0, 0
+  index: -1
+on
+  rotate: false
+  xy: 752, 2
+  size: 105, 37
+  orig: 105, 37
+  offset: 0, 0
+  index: -1
+pipka_green
+  rotate: false
+  xy: 2, 2
+  size: 11, 19
+  orig: 11, 19
+  offset: 0, 0
+  index: -1
+pipka_red
+  rotate: false
+  xy: 15, 2
+  size: 11, 19
+  orig: 11, 19
+  offset: 0, 0
+  index: -1
+play_deff
+  rotate: false
+  xy: 2, 455
+  size: 777, 138
+  orig: 777, 138
+  offset: 0, 0
+  index: -1
+play_press
+  rotate: false
+  xy: 781, 455
+  size: 777, 138
+  orig: 777, 138
+  offset: 0, 0
+  index: -1
+plus_def
+  rotate: false
+  xy: 1051, 2
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+plus_press
+  rotate: false
+  xy: 1147, 2
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+slot_city_logo
+  rotate: false
+  xy: 2, 815
+  size: 1388, 150
+  orig: 1388, 150
+  offset: 0, 0
+  index: -1
+spin_btn_deff
+  rotate: false
+  xy: 609, 133
+  size: 262, 254
+  orig: 262, 254
+  offset: 0, 0
+  index: -1
+spin_btn_press
+  rotate: false
+  xy: 873, 133
+  size: 262, 254
+  orig: 262, 254
+  offset: 0, 0
+  index: -1
+spin_def
+  rotate: false
+  xy: 1137, 133
+  size: 272, 307
+  orig: 272, 307
+  offset: 0, 0
+  index: -1
+spin_press
+  rotate: false
+  xy: 1411, 133
+  size: 272, 307
+  orig: 272, 307
+  offset: 0, 0
+  index: -1
+text-1
+  rotate: false
+  xy: 2, 595
+  size: 1381, 53
+  orig: 1381, 53
+  offset: 0, 0
+  index: -1
+text-2
+  rotate: false
+  xy: 2, 650
+  size: 1381, 53
+  orig: 1381, 53
+  offset: 0, 0
+  index: -1
+text-3
+  rotate: false
+  xy: 2, 705
+  size: 1381, 53
+  orig: 1381, 53
+  offset: 0, 0
+  index: -1
+text-4
+  rotate: false
+  xy: 2, 760
+  size: 1381, 53
+  orig: 1381, 53
+  offset: 0, 0
+  index: -1
+user_icon
+  rotate: false
+  xy: 256, 2
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+v_off
+  rotate: false
+  xy: 380, 2
+  size: 62, 60
+  orig: 62, 60
+  offset: 0, 0
+  index: -1
+v_on
+  rotate: false
+  xy: 318, 2
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+volume-1
+  rotate: false
+  xy: 199, 2
+  size: 55, 55
+  orig: 55, 55
+  offset: 0, 0
+  index: -1
+volume-2
+  rotate: false
+  xy: 28, 2
+  size: 55, 54
+  orig: 55, 54
+  offset: 0, 0
+  index: -1
+volume-3
+  rotate: false
+  xy: 85, 2
+  size: 55, 54
+  orig: 55, 54
+  offset: 0, 0
+  index: -1
+volume-4
+  rotate: false
+  xy: 142, 2
+  size: 55, 54
+  orig: 55, 54
+  offset: 0, 0
+  index: -1
+volume_background
+  rotate: false
+  xy: 241, 133
+  size: 366, 60
+  orig: 366, 60
+  offset: 0, 0
+  index: -1
+volume_progress
+  rotate: false
+  xy: 1437, 2
+  size: 252, 7
+  orig: 252, 7
+  offset: 0, 0
+  index: -1
